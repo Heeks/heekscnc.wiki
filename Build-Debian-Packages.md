@@ -99,7 +99,7 @@ python-ocl
 
 Then you have to build and install Debian packages of OpenCAMlib.
 
-svn checkout http://github.com/aewallin/opencamlib opencamlib
+svn checkout http://github.com/aewallin/opencamlib/trunk/ opencamlib
 
 cd opencamlib
 
