@@ -26,7 +26,9 @@ This will produces 3 packages: libarea0, libarea-dev and python-area.
 
 Install packages
 
-cd .. sudo dpkg -i libarea*.deb python-area*.deb
+cd ..
+
+sudo dpkg -i libarea*.deb python-area*.deb
 
 
 HeeksCAD
