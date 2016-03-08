@@ -7,7 +7,7 @@ HeeksCAD requires libarea, this section will explain how to build and install li
 
 Install build dependencies
 
-sudo apt-get install subversion build-essential debhelper cmake libboost-python-dev
+sudo apt-get install subversion build-essential debhelper cmake python-dev libboost-python-dev
 
 
 Fetch sources
