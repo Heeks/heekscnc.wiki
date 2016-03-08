@@ -99,9 +99,11 @@ python-ocl
 
 Then you have to build and install Debian packages of OpenCAMlib.
 
-git clone https://github.com/aewallin/opencamlib.git
+svn checkout http://github.com/aewallin/opencamlib opencamlib
 
 cd opencamlib
+
+do I need this line?
 
 bzr branch lp:~neomilium/opencamlib/packaging debian
 
