@@ -69,7 +69,50 @@ cd .. sudo dpkg -i *heeks*.deb
 
 Optional: HeeksCNC
 
-If you want to use HeeksCNC, CAM plugin, have a look to: https://code.google.com/p/heekscnc/wiki/DebianPackagesBuild
+If you want to use HeeksCNC, CAM plugin, do the following:
 
+( I am still testing these instructions )
 
-( to do, copy this page to github wiki with github svn path )
+Fetch sources
+
+svn checkout http://heekscnc.googlecode.com/svn/trunk/ heekscnc
+
+cd heekscnc
+
+Build packages
+
+dpkg-buildpackage -b -us -uc
+
+cd ..
+
+This will produces 1 package: heekscnc.
+
+Install runtime dependencies
+
+python-area
+
+Be sure that python-area package from libarea is correctly installed.
+
+python-ocl
+
+Then you have to build and install Debian packages of OpenCAMlib.
+
+git clone https://github.com/aewallin/opencamlib.git
+
+cd opencamlib
+
+bzr branch lp:~neomilium/opencamlib/packaging debian
+
+dpkg-buildpackage -b -us -uc
+
+cd ..
+
+sudo dpkg -i python-ocl*.deb
+
+Install packages
+
+sudo dpkg -i heekscnc*.deb
+
+Enjoy!
+
+heekscad 
