@@ -45,7 +45,8 @@ On more recent system: sudo apt-get install liboce-visualization-dev libwxgtk2.8
 
 Fetch sources
 
-svn checkout https://github.com/danheeks/heekscad/trunk/ heekscad cd heekscad
+svn checkout https://github.com/danheeks/heekscad/trunk/ heekscad
+cd heekscad
 
 
 Build packages
