@@ -1,3 +1,5 @@
+( copied from https://code.google.com/archive/p/heekscad/wikis/BuildDebianPackages.wiki )
+
 Requirement: libarea
 
 HeeksCAD requires libarea, this section will explain how to build and install libarea using the Debian way.
