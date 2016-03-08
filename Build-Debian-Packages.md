@@ -77,7 +77,7 @@ If you want to use HeeksCNC, CAM plugin, do the following:
 
 Fetch sources
 
-svn checkout http://heekscnc.googlecode.com/svn/trunk/ heekscnc
+svn checkout http://github.com/Heeks/heekscnc/trunk/ heekscnc
 
 cd heekscnc
 
