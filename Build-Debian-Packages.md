@@ -12,7 +12,9 @@ sudo apt-get install subversion build-essential debhelper cmake libboost-python-
 
 Fetch sources
 
-svn checkout http://github.com/danheeks/libarea/trunk/ libarea cd libarea
+svn checkout http://github.com/danheeks/libarea/trunk/ libarea
+
+cd libarea
 
 
 Build packages
