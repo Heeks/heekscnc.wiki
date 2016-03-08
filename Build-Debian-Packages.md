@@ -64,7 +64,9 @@ If you want a fully translated version: sudo apt-get install wx2.8-i18n
 
 Install packages
 
-cd .. sudo dpkg -i *heeks*.deb 
+cd ..
+
+sudo dpkg -i *heeks*.deb 
 
 
 Optional: HeeksCNC
