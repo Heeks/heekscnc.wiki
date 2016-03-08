@@ -12,7 +12,7 @@ sudo apt-get install subversion build-essential debhelper cmake python-dev libbo
 
 Fetch sources
 
-svn checkout http://github.com/danheeks/libarea/trunk/ libarea
+svn checkout http://github.com/Heeks/libarea/trunk/ libarea
 
 cd libarea
 
@@ -45,7 +45,7 @@ On more recent system: sudo apt-get install liboce-visualization-dev libwxgtk2.8
 
 Fetch sources
 
-svn checkout https://github.com/danheeks/heekscad/trunk/ heekscad
+svn checkout https://github.com/Heeks/heekscad/trunk/ heekscad
 
 cd heekscad
 
