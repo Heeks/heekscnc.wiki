@@ -1,5 +1,3 @@
-( copied from https://code.google.com/archive/p/heekscad/wikis/HeeksCncUnderUbuntu.wiki )
-
 There are 3 ways to use HeeksCNC suite: * The easiest is to use PPA to install directly Ubuntu packages * If you want to build it locally, it recommended to use Debian packaging way * Or you can build it using CMake, the regular way
 Use PPA (Personal Package Archives)
 
