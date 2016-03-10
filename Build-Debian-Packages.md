@@ -1,4 +1,4 @@
-HeeksCNC requires [HeeksCAD](https://github.com/Heeks/heekscad), please follow instructions to [build Debian packages for HeeksCAD](https://github.com/Heeks/heekscad/wiki/BuildDebianPackages)
+HeeksCNC requires [HeeksCAD](https://github.com/Heeks/heekscad), please follow instructions to [build Debian packages for HeeksCAD](https://github.com/Heeks/heekscad/wiki/Build-Debian-Packages)
 
 # Fetch sources #
 
