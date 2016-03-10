@@ -38,5 +38,6 @@ sudo dpkg -i heekscnc*.deb
 ```
 
 # Enjoy! #
-
+```
 heekscad 
+```
