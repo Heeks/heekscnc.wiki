@@ -1,5 +1,10 @@
 HeeksCNC requires [HeeksCAD](https://github.com/Heeks/heekscad), please follow instructions to [build Debian packages for HeeksCAD](https://github.com/Heeks/heekscad/wiki/Build-Debian-Packages)
 
+## Install build dependencies ##
+```
+sudo apt-get install git bzr libboost-dev
+```
+
 # Fetch sources #
 
 ```
