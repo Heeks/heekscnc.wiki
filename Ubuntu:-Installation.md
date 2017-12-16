@@ -2,8 +2,8 @@
 
 There are 3 ways to use HeeksCNC suite:
   * The easiest is to use PPA to install directly Ubuntu packages
-  * If you want to build it locally, it recommended to use [Debian packaging way](BuildDebianPackages.md)
-  * Or you can build it using CMake, [the regular way](BuildHeeksCncUnderLinux.md)
+  * If you want to build it locally, it recommended to use [Debian packaging way](https://github.com/Heeks/heekscnc/wiki/Build-Debian-Packages)
+  * Or you can build it using CMake, [the regular way](https://github.com/Heeks/heekscnc/wiki/Build-Under-Linux)
 
 # Use PPA (Personal Package Archives) #
 
@@ -46,15 +46,3 @@ Install HeeksCNC:
 ```
 sudo apt-get install heekscnc
 ```
-
-# Build it the Debian way #
-
-This method allow you to build all Debian packages related to HeeksCNC.
-
-Instructions are available on a [dedicated wiki page](BuildDebianPackages.md)
-
-# Build it the standard way #
-
-This method allow you to build HeeksCNC and its dependencies using CMake.
-
-Instructions are available on a [dedicated wiki page](BuildHeeksCncUnderLinux.md) and in _README.Unix_ file in sources root directory.
