@@ -7,13 +7,30 @@ There are 3 ways to use HeeksCNC suite:
 
 # Use PPA (Personal Package Archives) #
 
-## Developement version
+## Stable version
+
+Add [CAM PPA](https://launchpad.net/~neomilium/+archive/cam) to your repositories list:
+```
+sudo add-apt-repository ppa:neomilium/cam
+```
+
+Update your packages list:
+```
+sudo apt-get update
+```
+
+Install HeeksCNC:
+```
+sudo apt-get install heekscnc
+```
+
+## Development version
 
 HeeksCNC and related tools (HeeksCAD, libarea, OpenCAMLib) are daily packaged in [heekscnc-devel PPA](https://launchpad.net/~neomilium/+archive/heekscnc-devel).
 
 Note: this PPA provides development versions of HeeksCNC, HeeksCAD, libarea and OpenCAMLib.
 
-Supported versions: Precise (12.04 LTS), Trusty (14.04 LTS), Vivid (15.04), Wily (15.10).
+Supported versions: Precise (12.04 LTS), Trusty (14.04 LTS), Xenial (16.04), Zesty (17.04), Artful (17.10), Bionic (18.04).
 
 Add [heekscnc-devel PPA](https://launchpad.net/~neomilium/+archive/heekscnc-devel) to your repositories list:
 ```
