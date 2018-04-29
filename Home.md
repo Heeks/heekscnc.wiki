@@ -1,6 +1,6 @@
 HeeksCNC is CAD/CAM software, currently just for 3-axis milling machine.
 
-You can get HeeksCNC for Windows from www.heeks.net
+You can get HeeksCNC for Windows from http://sites.google.com/site/heekscad/
 
 There is online user help there too.
 
