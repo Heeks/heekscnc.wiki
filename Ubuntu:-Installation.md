@@ -26,18 +26,18 @@ sudo apt-get install heekscnc
 
 ## Development version
 
-HeeksCNC and related tools (HeeksCAD, libarea, OpenCAMLib) are daily packaged in [heekscnc-devel PPA](https://launchpad.net/~neomilium/+archive/heekscnc-devel).
+HeeksCNC and related tools (_HeeksCAD_, _libarea_, _OpenCAMLib_) are daily packaged in [heekscnc-devel PPA](https://launchpad.net/~neomilium/+archive/heekscnc-devel).
 
-Note: this PPA provides development versions of HeeksCNC, HeeksCAD, libarea and OpenCAMLib.
-
-Supported versions: Precise (12.04 LTS), Trusty (14.04 LTS), Xenial (16.04), Zesty (17.04), Artful (17.10), Bionic (18.04).
+Note: this PPA provides development versions of _HeeksCNC_, _HeeksCAD_, _libarea_ and _OpenCAMLib_.
 
 Add [heekscnc-devel PPA](https://launchpad.net/~neomilium/+archive/heekscnc-devel) to your repositories list:
+
 ```
 sudo add-apt-repository ppa:neomilium/heekscnc-devel
 ```
 
 Update your packages list:
+
 ```
 sudo apt-get update
 ```
