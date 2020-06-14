@@ -32,7 +32,7 @@ Then you have to build and install Debian packages of OpenCAMlib.
 ```
 git clone https://github.com/aewallin/opencamlib.git
 cd opencamlib
-bzr branch lp:~neomilium/opencamlib/packaging debian
+git clone https://git.launchpad.net/~neomilium/opencamlib/+git/packaging  debian
 dpkg-buildpackage -b -us -uc
 cd ..
 sudo dpkg -i python-ocl*.deb
